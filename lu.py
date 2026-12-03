@@ -10,8 +10,3 @@ def lu(sistema: Sistema):
     sistema.u = sistema.a
     es.imprimir_matriz(sistema.u, 'U:')
     es.imprimir_matriz(sistema.l,'L:')
-    
-
-
-
-

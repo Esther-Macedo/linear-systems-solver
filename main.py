@@ -1,6 +1,8 @@
 from Sistema import Sistema
 from gauss import gauss, gauss_parcial
-from lu import lu
+from gauss_jacobi import gauss_jacobi
+# from lu import lu
+
 import es
 
 def main():
@@ -25,8 +27,10 @@ def main():
                 gauss(sistema)
             case 'r':
                 gauss_parcial(sistema)
-            case 'l':
-                lu(sistema)
+            case 'g':
+                #lu(sistema)
+                gauss_jacobi(sistema)
+
             case 'e':
                 running = False
                 break

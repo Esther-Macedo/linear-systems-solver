@@ -3,9 +3,11 @@ from dataclasses import dataclass
 @dataclass
 class Sistema:
     '''Classe para guardar valores dos sistema'''
+    a_copia: list
+    c_copia: list
     a: list 
     c: list
-    x: list
+    x: list #vetor solução
     l: list #matriz L
     u: list #matriz U
     resolvido: bool = False #marca se o sistema já foi resilvido
