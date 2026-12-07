@@ -1,6 +1,6 @@
 from Sistema import Sistema
 from gauss import gauss, gauss_parcial
-from gauss_jacobi import gauss_jacobi
+from gauss_jacobi import gauss_jacobi, criterio_linhas, criterio_colunas
 # from lu import lu
 
 import es
@@ -28,9 +28,12 @@ def main():
             case 'r':
                 gauss_parcial(sistema)
             case 'g':
-                #lu(sistema)
-                gauss_jacobi(sistema)
-
+                max_iter, precisao = es.preencher_iteracao_precisão()
+                gauss_jacobi(sistema, max_iter, precisao)
+            case 'l':
+                criterio_linhas(sistema)
+            case 'o':
+                criterio_colunas(sistema)
             case 'e':
                 running = False
                 break

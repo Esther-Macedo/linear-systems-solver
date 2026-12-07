@@ -52,3 +52,10 @@ class Sistema:
         if l1 < len(self.a)> l2:
             self.a[l1],self.a[l2]=self.a[l2],self.a[l1]
             self.c[l1],self.c[l2]=self.c[l2],self.c[l1]
+
+
+    def trocar_colunas(self, c1:int, c2:int):
+        
+        for linha in range(self.tam()):
+            self.a[linha][c1],self.a[linha][c2] = self.a[linha][c2],self.a[linha][c1]
+
